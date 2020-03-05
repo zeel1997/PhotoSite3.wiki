@@ -14,6 +14,7 @@
 
 ### CONNECTING TO AWS WITH UBUNTU
 ![](https://github.com/zeel1997/PhotoSite3/blob/master/P3.png)
+![](https://github.com/zeel1997/PhotoSite3/blob/master/P4.png)
 
 
 # 5. Special Issue 1 (What happens when instances stop working ?)
