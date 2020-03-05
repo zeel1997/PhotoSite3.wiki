@@ -1,6 +1,6 @@
-**1.INTRODUCTION**
+# **1.INTRODUCTION**
 
-* Project:
+# * Project:
 * Install Simple PhotoSite in Ruby on Rails using SQLite database ONTO an Amazon EC2 instance via Docker.
 
 # **2. Demonstration of Application Working**
