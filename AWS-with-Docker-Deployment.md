@@ -21,6 +21,9 @@ In this project we tried to use dockerhub to make docker containers for images a
 
 *  However after installing all files such as ruby, rails and sqlite on the ubuntu serve, while trying to run the "docker-compose.yml" file we encountered an error saying: "ERROR: The Compose file '.\docker-compose.yml' is invalid because: ###services.web.build contains an invalid type, it should be a string, or an object".
 
+
+# 4.YOUTUBE URL:
+
 # 5. Special Issue 1 (What happens when instances stop working ?)
 After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for storage costs.
 
