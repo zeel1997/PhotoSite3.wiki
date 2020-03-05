@@ -9,11 +9,11 @@
 ![](https://github.com/zeel1997/PhotoSite3/blob/master/P1.png)
 
 ## SECURITY GROUPS
-![](images/P2.png)
+![](https://github.com/zeel1997/PhotoSite3/blob/master/P2.png)
 
 
 ### CONNECTING TO AWS WITH UBUNTU
-![](images/demo1.png)
+
 
 ![](images/P4.png)
 
