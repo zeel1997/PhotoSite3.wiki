@@ -6,16 +6,16 @@
 # **2. Demonstration of Application Working**
 
 # EC2 INSTANCE
-![](images/demo4.png)
+![](images/demo14.png)
 
 ## SECURITY GROUPS
-![](images/demo5.png)
+![](images/demo15.png)
 
 
 ### CONNECTING TO AWS WITH UBUNTU
-![](images/demo6.png)
+![](images/demo16.png)
 
-![](images/demo7.png)
+![](images/demo17.png)
 
 # 5. Special Issue 1 (What happens when instances stop working ?)
 After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for storage costs.
