@@ -13,9 +13,8 @@
 
 
 ### CONNECTING TO AWS WITH UBUNTU
+![](https://github.com/zeel1997/PhotoSite3/blob/master/P3.png)
 
-
-![](images/P4.png)
 
 # 5. Special Issue 1 (What happens when instances stop working ?)
 After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for storage costs.
