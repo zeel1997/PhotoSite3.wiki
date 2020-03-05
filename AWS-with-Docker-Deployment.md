@@ -3,7 +3,7 @@
 * Project:
 * Install Simple PhotoSite in Ruby on Rails using SQLite database ONTO an Amazon EC2 instance via Docker.
 
-**2. Demonstration of Application Working**
+# **2. Demonstration of Application Working**
 
 # EC2 INSTANCE
 
@@ -14,10 +14,10 @@
 
 
 
-5. Special Issue 1 (What happens when instances stop working ?)
+# 5. Special Issue 1 (What happens when instances stop working ?)
 After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for storage costs.
 
-6. Special Issue 2 (What happens when you reboot a instance and what can you do?)
+# 6. Special Issue 2 (What happens when you reboot a instance and what can you do?)
 
 An instance reboot is equivalent to an operating system reboot. In most cases, it takes only a few minutes to reboot your instance. When you reboot an instance, it keeps its public DNS name (IPv4), private IPv4 address, IPv6 address (if applicable), and any data on its instance store volumes.
 We can create rules to schedule reboots of our instances.
