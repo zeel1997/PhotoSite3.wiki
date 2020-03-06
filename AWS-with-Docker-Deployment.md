@@ -2,6 +2,7 @@
 
 # * Project:
 * Install Simple PhotoSite in Ruby on Rails using SQLite database ONTO an Amazon EC2 instance via Docker.
+# Youtube URL:
 
 # **2. Demonstration of Application Working**
 
@@ -19,7 +20,9 @@
 # 3.Issues
 In this project we tried to use dockerhub to make docker containers for images and use them on amazon ec2 ubuntu server.
 
-*  However after installing all files such as ruby, rails and sqlite on the ubuntu serve, while trying to run the "docker-compose.yml" file we encountered an error saying: "ERROR: The Compose file '.\docker-compose.yml' is invalid because: ###services.web.build contains an invalid type, it should be a string, or an object".
+*  After installing all files such as ruby, rails and sqlite on the ubuntu serve, while trying to run the "docker-compose.yml" file we encountered an error saying: "ERROR: The Compose file '.\docker-compose.yml' is invalid because: ###services.web.build contains an invalid type, it should be a string, or an object".
+
+Thus we were not able to complete the full project.
 
 
 # 4.YOUTUBE URL:
