@@ -2,7 +2,7 @@
 
 # * Project:
 * Install Simple PhotoSite in Ruby on Rails using SQLite database ONTO an Amazon EC2 instance via Docker.
-# Youtube URL:
+# Youtube URL:https://youtu.be/CMzh-HGaMEQ
 
 # **2. Demonstration of Application Working**
 
@@ -25,7 +25,7 @@ In this project we tried to use dockerhub to make docker containers for images a
 Thus we were not able to complete the full project.
 
 
-# 4.YOUTUBE URL:
+# 4.YOUTUBE URL:https://youtu.be/CMzh-HGaMEQ
 
 # 5. Special Issue 1 (What happens when instances stop working ?)
 After the instances stop working, the data is stored and can be modified by the administrator. Any bug-fixes can be done at this time. The only charge which taken is for storage costs.
